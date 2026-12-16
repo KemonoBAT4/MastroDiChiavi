@@ -9,7 +9,7 @@ async def lifespan(_: fa.FastAPI):
     yield
 # #enddef lifespan
 
-app = fa.FastAPI(title="Vault server (zero-knowledge)", lifespan=lifespan)
+app = fa.FastAPI(title="Guardia di Porta (zero-knowledge)", lifespan=lifespan)
 
 app.include_router(api)
 
